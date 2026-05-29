@@ -1,0 +1,138 @@
+[
+  {
+    "id": 1,
+    "name": "FreshEdge",
+    "sector": "Distribution",
+    "description": "Leading produce distributor serving grocery stores and foodservice operators across the Midwest.",
+    "location": "Indianapolis, IN",
+    "status": "Current"
+  },
+  {
+    "id": 2,
+    "name": "Shamrock Group",
+    "sector": "Distribution",
+    "description": "Route-based provider of ice, syrups, gas, chemicals, and equipment to restaurants, convenience stores, and grocery retailers.",
+    "location": "Minneapolis, MN",
+    "status": "Current"
+  },
+  {
+    "id": 3,
+    "name": "DuraMark Technologies",
+    "sector": "Manufacturing",
+    "description": "Provider of digitally printed durable decals and labels engineered to withstand extreme environmental conditions.",
+    "location": "Westfield, IN",
+    "status": "Current"
+  },
+  {
+    "id": 4,
+    "name": "Accelevation",
+    "sector": "Manufacturing",
+    "description": "Vertically integrated group of precision manufacturers serving data center, electric vehicle, and robotics end markets.",
+    "location": "Springboro, OH",
+    "status": "Current"
+  },
+  {
+    "id": 5,
+    "name": "ALM Positioners",
+    "sector": "Manufacturing",
+    "description": "Designer and producer of automated positioning equipment used by industrial manufacturers for precision assembly applications.",
+    "location": "Rock Island, IL",
+    "status": "Current"
+  },
+  {
+    "id": 6,
+    "name": "Heartland Steel Products",
+    "sector": "Manufacturing",
+    "description": "Designs and manufactures steel pallet racking systems under the SpaceRAK brand and engineered structural steel mezzanine platforms.",
+    "location": "Oak Brook, IL",
+    "status": "Current"
+  },
+  {
+    "id": 7,
+    "name": "P1 Dental Partners",
+    "sector": "Healthcare Services",
+    "description": "Physician-led dental service organization operating multiple practices with a focus on Midwest markets.",
+    "location": "Indianapolis, IN",
+    "status": "Current"
+  },
+  {
+    "id": 8,
+    "name": "Dental Alliance Group",
+    "sector": "Healthcare Services",
+    "description": "Provides dental products and services to dental practices and laboratories across 48 states.",
+    "location": "Columbus, OH",
+    "status": "Current"
+  },
+  {
+    "id": 9,
+    "name": "CST Utilities",
+    "sector": "Business Services",
+    "description": "Infrastructure services provider offering excavation and underground maintenance to public utilities and telecom companies.",
+    "location": "Columbus, OH",
+    "status": "Current"
+  },
+  {
+    "id": 10,
+    "name": "KCI Telecommunications",
+    "sector": "Business Services",
+    "description": "Premier provider of telecom engineering, installation, data center support, and network management services for carriers and enterprises.",
+    "location": "Harrisburg, NC",
+    "status": "Current"
+  },
+  {
+    "id": 11,
+    "name": "Steadfast Alliance",
+    "sector": "Business Services",
+    "description": "Leading provider of commercial landscape maintenance and installation services across Florida.",
+    "location": "San Antonio, FL",
+    "status": "Current"
+  },
+  {
+    "id": 12,
+    "name": "Beacon Communications",
+    "sector": "Business Services",
+    "description": "Full-service provider of critical communications, security, and AV systems to healthcare, education, and corporate facilities.",
+    "location": "Denver, CO",
+    "status": "Current"
+  },
+  {
+    "id": 13,
+    "name": "BlueAlly",
+    "sector": "Business Services",
+    "description": "Leading provider of IT professional services and managed solutions for enterprise clients across North America.",
+    "location": "Cary, NC",
+    "status": "Current"
+  },
+  {
+    "id": 14,
+    "name": "Business Solution Partners",
+    "sector": "Business Services",
+    "description": "Value-added reseller and managed services provider of enterprise software platforms for mid-market companies.",
+    "location": "Roslyn, NY",
+    "status": "Current"
+  },
+  {
+    "id": 15,
+    "name": "Sophistiplate",
+    "sector": "Consumer",
+    "description": "Designer and marketer of premium single-use and reusable tableware and entertaining products sold through retail and e-commerce.",
+    "location": "College Park, GA",
+    "status": "Current"
+  },
+  {
+    "id": 16,
+    "name": "Matilda Jane Clothing",
+    "sector": "Consumer",
+    "description": "Designer and manufacturer of uniquely styled children's clothing sold direct-to-consumer through trunk shows and online.",
+    "location": "Fort Wayne, IN",
+    "status": "Exited"
+  },
+  {
+    "id": 17,
+    "name": "Pure Wafer",
+    "sector": "Manufacturing",
+    "description": "Provider of silicon wafer reclaim services, test wafer manufacturing, and thin film deposition products for semiconductor customers.",
+    "location": "San Jose, CA",
+    "status": "Exited"
+  }
+]

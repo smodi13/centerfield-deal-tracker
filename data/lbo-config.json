@@ -1,0 +1,45 @@
+{
+  "company": {
+    "name": "Midwest Precision Components",
+    "tagline": "A fictional lower middle market precision manufacturing company used for illustrative LBO modeling.",
+    "description": "Midwest Precision Components manufactures high-tolerance machined parts and assemblies for industrial, aerospace, and automotive customers across the Midwest."
+  },
+  "defaults": {
+    "baseRevenue": 45,
+    "ebitdaMargin": 22,
+    "entryMultiple": 8.5,
+    "revenueGrowth": 8,
+    "debtEbitda": 4.0,
+    "interestRate": 7.5,
+    "exitMultiple": 9.0,
+    "holdPeriod": 5,
+    "capexPercent": 3.0,
+    "taxRate": 25.0
+  },
+  "ranges": {
+    "entryMultiple": { "min": 5.0, "max": 14.0, "step": 0.5 },
+    "revenueGrowth": { "min": 0, "max": 20, "step": 1 },
+    "ebitdaMargin": { "min": 10, "max": 40, "step": 1 },
+    "debtEbitda": { "min": 1.0, "max": 7.0, "step": 0.5 },
+    "interestRate": { "min": 3.0, "max": 15.0, "step": 0.5 },
+    "exitMultiple": { "min": 5.0, "max": 16.0, "step": 0.5 },
+    "holdPeriod": { "min": 3, "max": 8, "step": 1 }
+  },
+  "labels": {
+    "baseRevenue": "Entry Revenue ($M)",
+    "ebitdaMargin": "EBITDA Margin (%)",
+    "entryMultiple": "Entry EV / EBITDA (x)",
+    "revenueGrowth": "Revenue Growth Rate (%)",
+    "debtEbitda": "Debt / EBITDA at Entry (x)",
+    "interestRate": "Interest Rate (%)",
+    "exitMultiple": "Exit EV / EBITDA (x)",
+    "holdPeriod": "Hold Period (Years)"
+  },
+  "chartColors": {
+    "equity": "#c9a84c",
+    "debt": "#1a3760",
+    "debtPaydown": "#22c55e",
+    "revenue": "#60a5fa",
+    "ebitda": "#c9a84c"
+  }
+}
